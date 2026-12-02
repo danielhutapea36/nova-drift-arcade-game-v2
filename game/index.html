@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NOVA DRIFT — a neon arcade harvest</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #03030c; height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: monospace, ui-monospace, monospace; color: #8b8bb5; min-height: 100vh;
+  }
+  h1 { color: #e8fbff; font-size: 20px; letter-spacing: 6px; margin: 0 0 10px; }
+  h1 span { color: #35f0ff; }
+  canvas {
+    display: block; width: 960px; height: 640px; max-width: 96vw; max-height: 78vh;
+    background: #070718; border: 1px solid #23234a; border-radius: 8px;
+    box-shadow: 0 0 60px rgba(53, 240, 255, 0.12);
+  }
+  .bar { display: flex; gap: 24px; margin-top: 12px; font-size: 13px; align-items: center; }
+  button {
+    background: none; border: 1px solid #35f0ff; color: #35f0ff; font: inherit;
+    padding: 4px 12px; border-radius: 4px; cursor: pointer;
+  }
+  button:hover { background: rgba(53, 240, 255, 0.12); }
+  kbd { border: 1px solid #3a3a5e; border-bottom-width: 2px; border-radius: 3px; padding: 0 5px; color: #d7d7ff; }
+</style>
+</head>
+<body>
+<h1>NOVA <span>DRIFT</span></h1>
+<canvas id="game" width="960" height="640"></canvas>
+<div class="bar">
+  <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd> steer &nbsp; <kbd>Space</kbd> fire &nbsp; <kbd>Enter</kbd> launch &nbsp; <kbd>R</kbd> retry</span>
+  <button id="mute" type="button">SOUND: ON (M)</button>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
